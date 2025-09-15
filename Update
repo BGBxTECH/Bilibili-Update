@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "title": "New Update Available!",
+  "subtitle": "ᇂ 100% Secure App No Virus\n  
+ᇂ Export Issue fixed 💯\n 
+ᇂ Templates Working 💯\n 
+ᇂ Hidden Features Enabled\n 
+ᇂ Default Ending Removed\n  
+ᇂ CPU: Universal\n",
+  "update_url": "https://example.com/download/app.apk",
+  "show_close_button": true,
+  "show_expandable_text": true,
+  "expandable_text": "This is the expanded text section providing additional details about the update. It can include more information about new features, improvements, or other relevant notes.",
+  "custom_app_name": "MyApp"
+}
